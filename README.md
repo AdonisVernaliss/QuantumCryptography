@@ -1,2 +1,13 @@
-#                                                     Quantum Cryptography
-<a href="https://readme-typing-svg.demolab.com?font=Josefin+Sans&size=40&color=00BC00&background=000000&center=true&vCenter=true&multiline=true&width=950&height=600&lines=01001110+01101001+01101000;+01101001+01101100+00100000;+01101000+01101001+01100011;+00101110+00100000+01001101;+01101111+01110010;+01101111+01101110"><img src="https://readme-typing-svg.demolab.com?font=Josefin+Sans&size=30&duration=3000&pause=500&color=360672&background=263F6800&center=true&vCenter=true&repeat=true&width=500&lines=BB84+|+DFMQKDS;To%20be%2C%20or%20not%20to%20be%3F" alt="To be, or not to be?" /></a>
+# Quantum Cryptography
+
+Educational Python simulations of quantum key distribution and related visualizations.
+
+| File | Example |
+| --- | --- |
+| [bb84.py](bb84.py) | BB84 simulation |
+| [QKDBasedOnSuperposition.py](QKDBasedOnSuperposition.py) | Superposition-based key-distribution simulation |
+| [DFMQKDS.py](DFMQKDS.py) | Multi-party key-distribution simulation |
+| [DFMQKDSVisualisation.py](DFMQKDSVisualisation.py) | Visualization of the multi-party simulation |
+| [chat_des_bb84_mk.py](chat_des_bb84_mk.py) | PyWebIO chat example combining DES and simulated key distribution |
+
+The examples use Python's standard library, with NumPy, Matplotlib, NetworkX, or PyWebIO imports depending on the selected file.
